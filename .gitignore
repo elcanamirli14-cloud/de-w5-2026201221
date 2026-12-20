@@ -1,0 +1,7 @@
+trips_*/
+zones_*.csv
+data_lake/
+venv/
+__pycache__/
+*.pyc
+.env
